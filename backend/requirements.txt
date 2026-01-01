@@ -1,0 +1,29 @@
+# FastAPI & Server
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.19
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+aiosqlite==0.20.0
+
+# Pydantic
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Whisper & ML
+transformers==4.48.0
+torch==2.5.1
+torchaudio==2.5.1
+accelerate==1.2.1
+librosa==0.10.2
+soundfile==0.12.1
+sentence-transformers==2.7.0
+faiss-cpu==1.7.4
+numpy<2.0  # Required for faiss-cpu compatibility
+
+# File handling
+aiofiles==24.1.0
+
+# Utilities
+python-dotenv==1.0.1
